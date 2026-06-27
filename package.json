@@ -1,0 +1,11 @@
+{
+  "name": "tensor-bench",
+  "version": "1.0.0",
+  "description": "GPU tensor benchmark suite",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/run.js"
+  },
+  "dependencies": { "express": "^4.18.2" }
+}
